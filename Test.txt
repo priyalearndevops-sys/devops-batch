@@ -1,0 +1,2 @@
+we are learning the Git/GitHub for DevOps Course. 
+and curretly working on Pulling the Request and try to contribute in socity.
